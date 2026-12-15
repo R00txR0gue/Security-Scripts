@@ -25,7 +25,7 @@ Kali Linux (192.168.1.8) scanning Metasploitable 2 (192.168.1.9) in a home lab.
 The earlier lab report used a host only network (192.168.56.x); the addresses
 differ because the VM network settings changed between sessions.
 
-![Scanner results](screenshot.png)
+![Scanner results](screenshot1.png)
 
 12 open ports were found on ports 1 to 1024: 21, 22, 23, 25, 53, 80, 111, 139, 445,
 512, 513 and 514.
